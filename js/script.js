@@ -62,7 +62,10 @@ function getSaved() {
 }
 function saveList(ids) { localStorage.setItem(storageKey, JSON.stringify(ids)); }
 function updateCount() {
-  document.querySelectorAll('.favourite-count').forEach(el => { el.textContent = getSaved().length; });
+document.querySelectorAll('.favourite-count').forEach(el => {
+    const count = getSaved().length;
+    el.textContent = count > 0 ? count : '';
+});
   document.querySelectorAll('.save-button').forEach(button => {
     button.textContent = getSaved().includes(button.dataset.id) ? 'Remove place' : 'Save place';
   });
