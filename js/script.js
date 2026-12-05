@@ -7,8 +7,8 @@ const places = [
     "location": "E-8, Islamabad",
     "description": "A famous mosque with a modern, tent-inspired design.",
     "detail": "Visit in the evening to see the mosque against the Margalla Hills. Dress respectfully and check visitor access.",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Faisal_Mosque_Islamabad.jpg?width=1000"
-  },
+    "image": "images/The_Faisal-Mosque_Islamabad.jpg"
+      },
   {
     "id": "monument",
     "name": "Pakistan Monument",
@@ -16,7 +16,7 @@ const places = [
     "location": "Shakarparian",
     "description": "A flower-shaped monument celebrating Pakistan’s history.",
     "detail": "The nearby museum and viewpoint make this a good stop for learning about the country.",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pakistan_Monument,_Islamabad.jpg?width=1000"
+    "image": "images/Pakistan_Monument_Islamabad.jpg"
   },
   {
     "id": "daman",
@@ -25,7 +25,7 @@ const places = [
     "location": "Margalla Hills",
     "description": "A hillside viewpoint overlooking the capital.",
     "detail": "Enjoy panoramic views of Islamabad. Visibility is often better on clear days.",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Daman-e-Koh,_Islamabad_1.jpg?width=1000"
+    "image": "images/Margala-Hills-National-Park.jpg"
   },
   {
     "id": "rawal",
@@ -34,7 +34,7 @@ const places = [
     "location": "Lake View Park",
     "description": "A peaceful lake with walking areas and scenic views.",
     "detail": "Lake View Park is a popular place for a relaxing family outing.",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rawal_Lake.jpg?width=1000"
+    "image": "images/Rawal_Lake.jpg"
   },
   {
     "id": "lok",
@@ -43,7 +43,7 @@ const places = [
     "location": "Shakarparian",
     "description": "A museum featuring Pakistan’s traditional arts and heritage.",
     "detail": "Explore displays about regional crafts, music and cultural traditions.",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lok_virsa_museum_islamabad.png?width=1000"
+    "image": "images/Lok_virsa_museum_islamabad.png"
   },
   {
     "id": "saidpur",
@@ -52,7 +52,7 @@ const places = [
     "location": "Margalla foothills",
     "description": "A historic village with traditional architecture and cafés.",
     "detail": "Walk through the village to see older buildings and enjoy local food.",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Saidpur_Village.jpg?width=1000"
+    "image": "images/Saidpur_Village.jpg"
   }
 ];
 const storageKey = 'islamabad-favourites';

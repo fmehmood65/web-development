@@ -1,24 +1,66 @@
-# Discover Islamabad — Beginner City Guide
+# Discover Islamabad – City Guide
 
-CPU4104 student practice project built with plain HTML, CSS and JavaScript.
+## Project Overview
 
-## How to run
-Open `index.html` in Chrome or use VS Code Live Server. Internet access is required for Wikimedia Commons photographs. No libraries or build steps are needed.
+Discover Islamabad is a tourism website developed for the CPU4104 module. The purpose of this website is to help visitors explore popular attractions, learn about Islamabad and save their favourite places.
 
-## Files
-- Five `.html` pages are the main pages.
-- `css/style.css` controls colours, spacing and responsive layout.
-- `js/script.js` controls searching, category filtering, favourites, details and contact validation.
-- `IMAGE_CREDITS.md` records photographers, source pages and licences.
-- `evidence/` is reserved for your own Lighthouse before/after screenshots.
+## Technologies Used
 
-## Testing checklist
-1. Search and filter attractions.
-2. Save a place, check the count, open My Places, remove it.
-3. Expand and hide details.
-4. Submit an empty contact form, invalid email and valid entries.
-5. Test at mobile, tablet and desktop widths using Chrome Developer Tools.
-6. Run Lighthouse accessibility audit and save genuine before/after evidence.
+- HTML – Website structure and content.
+- CSS – Styling, colours, spacing and responsive layout.
+- JavaScript – Interactive features and form validation.
+- LocalStorage – Saving favourite places in the browser.
 
-## Important
-The contact form is a demonstration and does not send messages. Saved places use localStorage in your browser. Photographs are remotely hosted and have not been bundled locally. Download properly licensed copies yourself if offline submission is required, and keep credits. This is a starting implementation: review, test and be ready to explain the code in your presentation. Upload to the course GitHub and record the required 8–10 minute presentation yourself.
+## Website Pages
+
+- Home (index.html) – Introduction to Islamabad and popular attractions.
+- Attractions (attractions.html) – Six attractions with search and category filtering.
+- My Places (favourites.html) – Displays saved attractions and allows users to remove them.
+- About (about.html) – Information about Islamabad.
+- Contact (contact.html) – Contact form with input validation.
+
+## How to Run
+
+1. Open the Discover_Islamabad folder in Visual Studio Code.
+2. Open index.html.
+3. Right-click and select Open with Live Server.
+4. The website will open in the browser.
+
+No additional libraries or build steps are required. Website photographs are stored locally.
+
+## Project Files
+
+- css/style.css – Website styling and responsive design.
+- js/script.js – Website functionality.
+- images/ – Locally stored photographs.
+- evidence/ – Testing screenshots and debugging documentation.
+- IMAGE_CREDITS.md – Image sources and licensing information.
+- README.md – Project documentation.
+
+## Website Features
+
+- Responsive website layout.
+- Search and category filtering.
+- Expandable attraction details.
+- Save and remove favourite places.
+- Browser-based storage.
+- Contact form validation.
+- Accessible navigation and image alternative text.
+
+## Testing and Debugging
+
+The website was tested using Google Chrome Developer Tools and Lighthouse. Issues relating to colour contrast, image paths and CSS formatting were identified and corrected during development.
+
+Before-and-after screenshots and explanations are included in the evidence folder.
+
+## Image Credits
+
+Image sources, photographers and licensing information are documented in IMAGE_CREDITS.md.
+
+## Limitations
+
+The contact form is for demonstration purposes and does not send actual messages. Favourite places are stored locally in the user's browser.
+
+## Conclusion
+
+This project demonstrates the practical use of HTML, CSS and JavaScript to create an interactive and responsive tourism website.

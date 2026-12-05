@@ -38,7 +38,7 @@ body {
 }
 .brand small {
   display:block;
-  color:var(--copper);
+  color:#914a25;
   font-size:11px;
   letter-spacing:2px;
 }
@@ -48,12 +48,14 @@ nav {
   gap:18px;
 }
 nav a {
-  text-decoration:none;
-  color:var(--navy);
-  font-weight:bold;
+    text-decoration:none;
+    color:var(--navy);
+    font-weight:bold;
 }
+
 nav a[aria-current="page"] {
-  color:var(--copper);
+    color:#8B4513;
+
 }
 a:hover, button:hover {
   opacity:.82;
@@ -109,7 +111,7 @@ h2 {
 }
 .button, .card button {
   display:inline-block;
-  background:var(--copper);
+  background:#9a4b28;
   color:white;
   border:0;
   border-radius:8px;
@@ -308,4 +310,5 @@ footer a {
         display: flex;
     }
   }
+ 
  
